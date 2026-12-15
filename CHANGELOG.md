@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The Codex-support plan is parked under `.plan/parked/codex-support/` (steps 1–3 merged; step 5 part 1 kept on its branch), with a note on how to resume it.
 - Quick start and the bridge banner recommend importing the plugin already bundled with npm while Figma Community review is pending. Manual setup docs cover the stable manifest path, standalone release ZIPs, matching bridge versions, and the different update steps for bridge-managed, ZIP and Community installs.
 - Architecture and contributor docs describe manual-install release assets and the `zip`/`unzip` tooling used to package and check them.
+- Dependencies: Claude Agent SDK 0.3.346 (was 0.3.263), `ws` 8.23.2, `zod` 4.6.7; development tooling moves to TypeScript 7.0.2 (was 5.9.3), `@figma/plugin-typings` 1.143.0, `marked` 18.4.1, `tsx` 4.23.16 and `@types/node` 24.19.5. The plugin type-check now lists the Node types explicitly, since TypeScript 6+ no longer includes every `@types` package by default. The publish workflow moves to `actions/checkout@v7`, `actions/setup-node@v7` and Node 26.
 
 ## [0.3.2]
 

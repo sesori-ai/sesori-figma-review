@@ -10,10 +10,11 @@
     "check": "tsc --noEmit && tsx src/sandbox.check.ts && tsx src/ui-control.check.ts"
   },
   "devDependencies": {
-    "@figma/plugin-typings": "^1.138.0",
+    "@figma/plugin-typings": "^1.143.0",
+    "@types/node": "^24.19.5",
     "esbuild": "^0.28.2",
-    "marked": "^18.0.12",
-    "tsx": "^4.23.13",
-    "typescript": "^5.9.0"
+    "marked": "^18.4.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
   }
 }
