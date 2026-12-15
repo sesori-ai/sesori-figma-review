@@ -12,9 +12,9 @@
     "build": "esbuild src/bridge.ts --bundle --platform=node --format=esm --packages=external --banner:js='#!/usr/bin/env node' --outfile=dist/bridge.mjs --log-level=warning && chmod +x dist/bridge.mjs"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
-    "@types/ws": "^8.18.0",
-    "tsx": "^4.23.13",
-    "typescript": "^5.9.0"
+    "@types/node": "^24.19.5",
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
   }
 }
